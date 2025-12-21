@@ -1,7 +1,7 @@
-// src/pages/MathQuizPage.tsx (리팩토링 버전)
+// src/pages/QuizPage.tsx (범용 퀴즈 페이지)
 import { useState, useEffect, useRef, useCallback, useMemo, FormEvent } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import './MathQuizPage.css';
+import './QuizPage.css';
 import { useQuizStore } from '../stores/useQuizStore';
 import { GameTipModal } from '../components/GameTipModal';
 import { QuizCard } from '../components/QuizCard';
@@ -29,7 +29,7 @@ import {
 } from '../utils/urlParams';
 import { QuizQuestion } from '../types/quiz';
 
-export function MathQuizPage() {
+export function QuizPage() {
   // Zustand Selector 패턴 적용 - 필요한 값만 구독
   const score = useQuizStore((state) => state.score);
   const difficulty = useQuizStore((state) => state.difficulty);
