@@ -30,7 +30,7 @@ DECLARE
   v_badge_id TEXT;
   v_badge_def RECORD;
   v_cleared_levels INTEGER[];
-  v_all_cleared BOOLEAN;
+  v_all_cleared INTEGER;
   v_awarded_badges TEXT[] := ARRAY[]::TEXT[];
 BEGIN
   -- 해당 카테고리/주제의 뱃지 정의 조회
