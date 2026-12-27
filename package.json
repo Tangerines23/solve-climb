@@ -119,15 +119,15 @@
     "pre-report": "powershell -Command \"New-Item -ItemType Directory -Force reports/logs, reports/analysis, reports/security, reports/ci-reports\""
   },
   "dependencies": {
-    "@capacitor-community/admob": "^9.1.0",
-    "@capacitor/android": "^9.2.0",
-    "@capacitor/app": "^9.0.2",
-    "@capacitor/core": "^9.2.0",
-    "@capacitor/preferences": "^9.0.2",
-    "@capawesome/capacitor-google-sign-in": "^9.0.0",
-    "@radix-ui/react-slot": "^1.5.3",
-    "@sentry/react": "^11.28.0",
-    "@supabase/supabase-js": "^2.120.1",
+    "@capacitor-community/admob": "^9.1.2",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/preferences": "^9.0.3",
+    "@capawesome/capacitor-google-sign-in": "^9.1.0",
+    "@radix-ui/react-slot": "^1.5.4",
+    "@sentry/react": "^11.29.0",
+    "@supabase/supabase-js": "^2.121.0",
     "@t3-oss/env-core": "^0.13.11",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -137,7 +137,7 @@
     "react-router-dom": "^7.18.8",
     "tailwind-merge": "^3.7.3",
     "zod": "^4.6.7",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
